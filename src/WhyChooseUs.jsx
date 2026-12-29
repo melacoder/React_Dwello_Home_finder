@@ -5,7 +5,7 @@ import supportIcon from "./assets/support.svg";
 import informationIcon from "./assets/information.svg";
 
 const WhyChooseUs = () => {
-  let whyChooseUsDatas = [
+  let fetureCardData = [
     {
       Icon: mapIcon,
       head: "Expert Guidance",
@@ -43,7 +43,7 @@ const WhyChooseUs = () => {
           </p>
         </div>
         <div className="container mx-auto grid lg:grid-cols-4 ">
-          {whyChooseUsDatas.map((data, index) => {
+          {fetureCardData.map((data, index) => {
             return (
               <FeatureCard key = {index}
                 img={data.Icon}
