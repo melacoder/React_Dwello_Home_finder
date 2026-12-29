@@ -1,3 +1,4 @@
+import AboutSection from "./AboutSection";
 import Header from "./Header";
 import Hero from "./Hero";
 import Search from "./Search";
@@ -8,6 +9,7 @@ function App() {
       <Header/>
       <Hero/>
       <Search/>
+      <AboutSection/>
     </>
   );
 }
