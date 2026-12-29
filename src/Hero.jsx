@@ -3,18 +3,20 @@ import SignUpButton from "./SignUpButton";
 const Hero = () => {
   return (
     <>
-      <div className="grid grid-cols-2 bg-[#FEF7F2] ">
-        <div className="flex flex-col items-center py-50">
-          <h1 className="text-6xl font-extrabold ">Find Your <br /> Dream Home</h1>
-          <p className="text-xl font-medium text-[#2B1B12] max-w-sm line-clamp-4">
+      <div className="grid grid-cols-2 bg-[#FEF7F2]  ">
+        <div className=" container mx-auto max-w-xl flex flex-col  py-50 gap-5">
+          <h1 className="text-7xl font-extrabold ">
+            Find Your <br /> Dream Home
+          </h1>
+          <p className="text-lg font-bold text-[#2B1B12] max-w-sm">
             Explore our curated selection of exquisite properties meticulously
             tailored to your unique dream home vision
           </p>
-          <div>
-            <SignUpButton />
+          <div className=" py-10">
+            <SignUpButton size="lg"  style="forHero"/>
           </div>
         </div>
-        <div>
+        <div className="">
           <img src={heroImage} alt="" />
         </div>
       </div>
