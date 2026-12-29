@@ -3,7 +3,7 @@ import SignUpButton from "./SignUpButton";
 const Hero = () => {
   return (
     <>
-      <div className="grid grid-cols-2 bg-[#FEF7F2]  ">
+      <div className="grid grid:cols-1 lg:grid-cols-2 bg-[#FEF7F2]   ">
         <div className=" container mx-auto max-w-xl flex flex-col  py-50 gap-5">
           <h1 className="text-7xl font-extrabold ">
             Find Your <br /> Dream Home
@@ -17,7 +17,7 @@ const Hero = () => {
           </div>
         </div>
         <div className="">
-          <img src={heroImage} alt="" />
+          <img className="size-210" src={heroImage} alt="" />
         </div>
       </div>
     </>
