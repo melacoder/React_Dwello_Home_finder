@@ -6,7 +6,7 @@ const Search = () => {
   return (
     <>
       <div className="flex  items-center justify-center  ">
-        <div className=" flex w-300 items-center  bg-[#DDC7BB] p-15  justify-between rounded-lg  absolute     ">
+        <div className=" flex w-300 items-center  bg-[#DDC7BB] p-15  justify-between rounded-lg relative lg:absolute     ">
           <div className="flex justify-between bg-white rounded-lg active:outline-3 active:outline-amber-400 gap-x-3">
             <input
               className="p-3  outline-none rounded-lg placeholder:text-[#2B1B12] placeholder:font-semibold"

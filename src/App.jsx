@@ -7,11 +7,13 @@ import WhyChooseUs from "./WhyChooseUs";
 function App() {
   return (
     <>
-      <Header/>
-      <Hero/>
-      <Search/>
-      <AboutSection/>
-      <WhyChooseUs/>
+      <div >
+        <Header />
+        <Hero />
+        <Search/>
+        <AboutSection />
+        <WhyChooseUs />
+      </div>
     </>
   );
 }

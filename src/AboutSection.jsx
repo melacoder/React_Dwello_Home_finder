@@ -2,7 +2,7 @@ import luxuryHome from "./assets/luxury.svg";
 const AboutSection = () => {
   return (
     <>
-      <div className="grid grid-cols-2 mt-60 container  mx-auto ">
+      <div className="grid  grid-cols-1 lg:grid-cols-2 mt-60 container  mx-auto ">
         <div>
           <img className="rounded-lg" src={luxuryHome} alt="" />
         </div>
