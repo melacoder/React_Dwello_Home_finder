@@ -6,7 +6,7 @@ import SignUpButton from "./SignUpButton";
 const Header = () => {
   return (
     <>
-      <header className="   py-8 bg-[#FEF7F2]">
+      <header className="   pt-8 bg-[#FEF7F2]">
         <div className="flex justify-between container mx-auto px-6 ">
           <div className="">
             <img src={dwelloLogo} alt="" />
