@@ -2,8 +2,8 @@
 const PopularResidences = () => {
   return (
     <>
-      <div>
-        <h1>Our Popular Residences</h1>
+      <div className="flex items-center justify-center ">
+        <h1 className="text-5xl font-extrabold" >Our Popular Residences</h1>
       </div>
     </>
   )
