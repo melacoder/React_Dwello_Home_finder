@@ -1,4 +1,5 @@
 import AboutSection from "./AboutSection";
+import Feadback from "./Feadback";
 import Header from "./Header";
 import Hero from "./Hero";
 import PopularResidences from "./PopularResidences";
@@ -15,6 +16,7 @@ function App() {
         <AboutSection />
         <WhyChooseUs />
         <PopularResidences />
+        <Feadback/>
       </div>
     </>
   );
