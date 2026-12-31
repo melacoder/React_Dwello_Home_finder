@@ -9,7 +9,7 @@ const SignUpButton = ({ size = "md", style = "forHead", color="forHead" }) => {
   const styles = {
     forHead: "bg-[#2B1B12] font-bold",
     forHero: "bg-[#2B1B12] font-bold text-xl",
-    forResidence: "bg-[#2B1B12] font-bold text-md"
+    forResidence: "bg-[#2B1B12]  text-md"
 
 
   };
