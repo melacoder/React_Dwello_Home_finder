@@ -3,6 +3,7 @@ import Feadback from "./Feadback";
 import Header from "./Header";
 import Hero from "./Hero";
 import PopularResidences from "./PopularResidences";
+import Questions from "./Questions";
 import Search from "./Search";
 import WhyChooseUs from "./WhyChooseUs";
 
@@ -17,6 +18,7 @@ function App() {
         <WhyChooseUs />
         <PopularResidences />
         <Feadback/>
+        <Questions/>
       </div>
     </>
   );

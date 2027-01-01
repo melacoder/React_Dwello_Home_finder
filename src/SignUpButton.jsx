@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 
-const SignUpButton = ({ size = "md", style = "forHead", color="forHead" }) => {
+const SignUpButton = ({ size = "md", style = "forHead", color="forHead", name="signup" }) => {
   const sizes = {
     sm: "px-3 py-1",
     md: "px-7 py-2  ",
@@ -22,7 +22,7 @@ const SignUpButton = ({ size = "md", style = "forHead", color="forHead" }) => {
         to="/signup"
         className={`rounded-lg ${sizes[size]} ${styles[style]} ${colors[color]}`}
       >
-        signup
+        {name}
       </Link>
     </>
   );
