@@ -1,7 +1,3 @@
-import bedImg from "./assets/bed1.jpg";
-import person1 from "./assets/person1.jpg";
-import starIcon from "./assets/Star.svg";
-
 const FeadbackCard = ({ bed, person, star, name, city, rating, detail }) => {
   return (
     <>

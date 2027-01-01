@@ -43,7 +43,7 @@ const Feadback = () => {
 
   return (
     <>
-      <div>
+      <div className="bg-[#FEF7F2] py-2 mt-20 pb-20">
         <div className="flex justify-center my-20 text-5xl font-extrabold text-center text-[#2B1B12]">
           <h1>
             What People Say <br /> About Dwello
@@ -63,8 +63,10 @@ const Feadback = () => {
               />
             );
           })}
-
-          
+        </div>
+        <div className="flex justify-center  my-20 space-x-10 ">
+          <div className="bg-black  text-white font-bold rounded-3xl w-15 h-15 p-5">/\</div>
+          <div className="bg-black  rounded-3xl w-15 h-15 p-5">/\</div>
         </div>
       </div>
     </>
