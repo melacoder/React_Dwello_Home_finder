@@ -5,7 +5,7 @@ const Questions = () => {
   return (
     <>
       <div className="flex  flex-col items-center space-y-15 my-20">
-        <div className="text-5xl font-bold text-center">
+        <div className="text-5xl font-bold text-center space-y-5">
           <h1>Do You Have Any Questions? </h1>
           <p>Get Help From Us</p>
         </div>
