@@ -1,4 +1,9 @@
 import { Link } from "react-router-dom";
+import logo from "./assets/logo.svg"
+import facebook from "./assets/facebook.svg"
+import instagram from "./assets/instagram.svg"
+import x from "./assets/x.svg"
+
 const Footer = () => {
   return (
     <>
@@ -32,15 +37,15 @@ const Footer = () => {
           <div className="flex flex-col space-y-5">
             <h3>Our Social</h3>
             <span>
-              <img src="" alt="" />
+              <img src={instagram} alt="" />
               <Link to=""> Instagram</Link>
             </span>
             <span>
-              <img src="" alt="" />
+              <img src={facebook} alt="" />
               <Link to=""> Facebook</Link>
             </span>
             <span>
-              <img src="" alt="" />
+              <img src={x} alt="" />
               <Link to=""> Twitter (x)</Link>
             </span>
           </div>
