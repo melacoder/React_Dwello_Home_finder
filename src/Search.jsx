@@ -1,6 +1,7 @@
 import priceIcon from "./assets/price.svg";
 import locationIcon from "./assets/location.svg";
 import homeIcon from "./assets/home.svg";
+import SignUpButton from "./SignUpButton";
 
 const Search = () => {
   return (
@@ -28,6 +29,7 @@ const Search = () => {
             </select>
             <img src={priceIcon} alt="" />
           </div>
+          <SignUpButton size="md"/>
         </div>
       </div>
     </>
