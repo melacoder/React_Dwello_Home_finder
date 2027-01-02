@@ -32,7 +32,6 @@ const Footer = () => {
             <Link to=""> Events</Link>
             <Link to=""> Locations</Link>
             <Link to=""> Newsletter</Link>
-            <Link to=""> Resources</Link>
           </div>
           <div className="flex flex-col space-y-5">
             <h3 className="text-2xl font-bold">Our Social</h3>
